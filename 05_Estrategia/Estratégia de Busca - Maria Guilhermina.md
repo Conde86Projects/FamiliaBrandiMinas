@@ -192,6 +192,9 @@ Ao buscar, sempre testar estas variações:
 |------|-----------|---------------|-----------|
 | 2026-12-14 | Minhas Origens (inventários Baependi/Campanha/Cristina) | Brandi, Guilhermina, Paulino José dos Santos, Nicola | Nenhum resultado para a família |
 | 2026-12-14 | Web (busca geral) | "Maria Guilhermina Brandi", variações Brantes/Brandy/Baptista, Paulino + Baependi/Pouso Alto, Nicola/Nicolau Brandam | Nenhum documento novo; resultados dominados por homônima contemporânea |
+| 2026-12-14 | FamilySearch Registros (sem login) | Maria Guilhermina + variações (Brande/Brand/Brant/Brandy/Brantes/de Jesus/Baptista da Silveira), batismo 1855–1875, casamento 1870–1885, óbito 1919–1945, MG/Baependi; Paulino óbito 1909–1912 Baependi/Pouso Alto | 0 resultados em todos os recortes. Controles também 0: casamento de Nicola (1861) e nascimento de Gervazia (1864) — logo, os livros paroquiais do período não estão indexados na busca sem login; ausência aqui não prova inexistência |
+| 2026-12-14 | FamilySearch Catálogo | Baependi placeId 3053542; Pouso Alto placeId 3054070 (distrito de Baependi até 1874) | Catálogo exige login — livros/filmes/DGS e restrição de acesso ainda não levantados |
+| 2026-12-14 | Acervo Minas Justiça (TJMG) | Brandi, Guilhermina, Paulino José dos Santos, Nicola Brandi | Sistema temporariamente indisponível para atualização — repetir os 4 termos quando voltar |
 
 *(Adicione aqui cada busca que você realizar para não repetir esforço)*
 
