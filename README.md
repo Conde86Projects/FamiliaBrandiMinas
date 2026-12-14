@@ -4,22 +4,25 @@
 
 Este repositório contém os arquivos de pesquisa e documentação genealógica da Família Brandi (estruturados a partir de arquivos `.md` do Obsidian). Incluímos aqui todas as ramificações conhecidas da família, irmãos, tios e descendentes associados.
 
-## 🚨 Status da Investigação
-- ✅ **Casamento dos pais (Nicola + Anna Silvéria, 1861)** — Confirmado.
-- ✅ **Filhos de Maria Guilhermina (1879–1898)** — 12 registros de descendentes diretos encontrados.
-- ⚠️ **Casamento de Maria Guilhermina com Paulino** — Não localizado.
-- 🔴 **Batismo de Maria Guilhermina** — **Em busca**.
-- ⚠️ **Óbito de Maria Guilhermina** — Não localizado.
+## 🚨 Status da Investigação (atualizado em 14/12/2026)
+- ✅ **Casamento dos pais** — 20/11/1861, no Congonhal: "Nicolao **Blandi**, Italiano, **do Bispado de Policastro**" e Anna Silvéria (assento localizado na imagem do livro da Monserrate).
+- ✅ **Filhos de Maria Guilhermina (1879–1898)** — registros de descendentes diretos encontrados em Baependi.
+- ✅ **Irmãos dela localizados nos livros** — Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879, com Maria Guilhermina como madrinha), Amalia, Custódio (1882) e provavelmente Pedro Brandi (casou em 1890 no Congonhal).
+- 🔴 **Batismo de Maria Guilhermina** — **Em busca**. Não está no texto completo do livro de batismos da Monserrate, que tem lacuna aparente de jun/1863 a mar/1865; próxima frente: batismos desordenados de Pouso Alto.
+- ⚠️ **Casamento de Maria Guilhermina com Paulino** — Não localizado nos livros de Baependi (1829–1924), Pouso Alto (1844–1890) nem nos processos matrimoniais de Pouso Alto (1865–1889).
+- ⚠️ **Óbito de Maria Guilhermina** — Não localizado (viva até 1919; óbitos da Monserrate folheados até mai/1929, anos 1930 ausentes nesse trecho; Santa Maria 1919–1950 sem resultado). Próxima frente: anos 1930, Itanhandu e Andrelândia.
+- ⚠️ **Inventários/processos patrimoniais** — Nenhum Brandi/Paulino/Maria Guilhermina nas listas de Baependi, Campanha e Cristina (Minhas Origens); eventual inventário pode estar na comarca de Pouso Alto (arquivo do TJMG/COARPE).
+- 📋 Detalhes, fontes e log de buscas: [Estratégia de Busca — Maria Guilhermina](05_Estrategia/Estratégia%20de%20Busca%20-%20Maria%20Guilhermina.md)
 
 ## 🌳 Árvore Genealógica e Ramificações
 
 ### Geração 1 — Prováveis Avós
-- **Nicola Brandi** 🇮🇹 — Imigrante italiano, casado em 1861 em Baependi, MG.
+- **Nicola Brandi** 🇮🇹 — Imigrante italiano **do Bispado de Policastro**, casado em 20/11/1861 no Congonhal (Baependi, MG); também grafado Nicolao Blandi/Brande/Brandam.
 - **Anna Silvéria de Jesus** — Esposa de Nicola.
 
 ### Geração 2 — Foco da Pesquisa
 - 🔴 **Maria Guilhermina Brandi** — Investigação Ativa.
-- **Irmãos documentados:** Gervazia Brandam (batizada em 1865), Custódio Brande (batizado em 1882) entre outros.
+- **Irmãos documentados:** Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879), Amalia, Custódio (1882) e provavelmente Pedro Brandi (casou em 1890).
 
 ### Geração 3 — Filhos Confirmados / Ramificações
 | # | Nome | Evento | Data |
@@ -44,7 +47,9 @@ Este repositório contém os arquivos de pesquisa e documentação genealógica 
 ---
 
 ## 🗺️ Localidades de Busca (Minas Gerais)
-- **Baependi** ✅ Principal — a maioria dos registros ocorreram aqui (1879–1898). (Atenção a microfilmes restritos no FamilySearch).
+- **Baependi** ✅ Principal — a maioria dos registros ocorreram aqui (1879–1898). Livros paroquiais da Monserrate e da Santa Maria folheáveis online no FamilySearch com login; registro civil restrito a Centro FamilySearch.
+- **Pouso Alto** ⚠️ Casamento de Matilde (1891), Pedro Brandi (1890) e possível batismo/inventário; batismos desordenados ainda não folheados por completo.
+- **Itanhandu** ⚠️ Família ligada à região; candidato para o óbito dela.
 - **Piracicaba** ⚠️ Mencionada no óbito de Manoel.
 - **Andrelândia** ⚠️ Local para onde a família migrou posteriormente (Paulo, 1912).
 - **Campanha** ⚠️ Ponto de busca na 3ª geração (Maria Paulina, 1936).
