@@ -41,6 +41,14 @@ tags: [estrategia, busca, batismo, baependi]
 - Busca de Registros **logado** é difusa e só traz ela como mãe nos batismos dos filhos; nenhum batismo/casamento/óbito dela como principal no topo.
 - Adrian já escreveu a paróquias e cartórios sem resposta; Campanha pede data exata (que é justamente o que se procura). Com os livros online, a busca pode ser feita direto nas imagens/texto completo, sem depender das paróquias.
 
+### 🔎 Texto completo nos livros (14/12/2026) — achados e negativos
+- **Casamento dos pais confirmado na imagem:** 20/11/1861, no **Congonhal**, "Nicolao **Blandi**, Italiano, **do Bispado de Policastro**, tendo justificado seo estado livre, e Anna Silveria, desta Freguezia"; testemunhas Padre del Duca (?) e Felizardo Florencio da Silva. ARK https://www.familysearch.org/ark:/61903/3:1:9Q97-Y33D-4L7 — **nova pista de origem italiana: Diocese de Policastro** (Campânia/Basilicata). Grafia nova: **Blandi**.
+- **Irmãos localizados nos batismos de Baependi (DGS 004531696):** Gervazia, bat. 15/05/1865 Capela do Pinhal (ARK .../9Q97-Y338-XKG); **Maria**, nasc. 15/07/1871, filha de Nicolau Brande e Anna Pereira (ARK .../9Q97-Y338-XLF); **Anna**, bat. 18/04/1875 Capela de Santo Antônio da Piracicaba, padrinho Francisco Antonio Brande (ARK .../9Q97-Y338-XPV); **Ignez**, bat. 11/12/1879 na Matriz, filha de Nicolas Brandi e Anna Silveira, **madrinha Maria Guilhermina Brandi** (ARK .../9Q97-Y338-X1P) — ela já era madrinha da irmã em dez/1879. Pedro Brandi casou com Isabel Maria em Pouso Alto ~1889/1890 (ARK .../939V-3L95-Q5) — possível irmão, conferir filiação.
+- **Batismo dela não localizado** por texto completo em Batismos Baependi DGS 004531696 (72 "Guilhermina", nenhuma filha de Nicolau+Ana) — compatível com a lacuna jun/1863–mar/1865, grafia/OCR diferente, ou batismo em outra freguesia.
+- **Casamento dela com Paulino não encontrado** por texto completo em Casamentos Baependi 1829–1884 (DGS 004531698), Casamentos Pouso Alto 1844–1890 (DGS 004666945) nem nos processos matrimoniais de Pouso Alto 1865–1889 (DGS 004384143/004384223). Hipóteses: casamento após 1884 (livro 1884–1924, DGS 004531699, a buscar), outra freguesia, grafia não capturada pelo OCR, ou união sem casamento formal.
+- **Óbito dela não encontrado** por texto completo nos Óbitos Santa Maria 1919–1940/1940–1950. Óbitos Monserrate 1869–1943 (DGS 004531701) é só imagem: 1909–1912 ≈ imagens 535–575; 1919–1930 ≈ imagens 650–710 — folheação visual em andamento.
+- Campanha (batismos/casamentos Santo Antônio): nenhum registro da família por texto completo.
+
 
 ## O que sabemos com certeza
 
