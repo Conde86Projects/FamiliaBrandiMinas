@@ -31,6 +31,16 @@ tags: [estrategia, busca, batismo, baependi]
 - **Óbito dela (após 1919):** já é era do **registro civil** — buscar óbito civil em Baependi, Pouso Alto, Itanhandu e Andrelândia (1919–1945), inclusive na coleção FamilySearch "Brasil, Minas Gerais, Registro Civil". Óbito civil costuma trazer idade, filiação e cônjuge — pode resolver o ano de nascimento.
 - **Arquivo Eclesiástico da Diocese de Campanha:** os livros paroquiais antigos da região (Baependi, Pouso Alto) podem estar na Cúria Diocesana de Campanha, não só na paróquia.
 
+### 📚 Catálogo FamilySearch levantado com login (14/12/2026) — livros folheáveis online
+- **Baependi, Nossa Senhora do Monserrate** (koha:30068), imagens online: Batismos 1853–1880 (filme 1284988, **DGS 004531696**, índice+imagem+texto completo, 849 imagens; itens: 1853–1859 img 1–204, jan/1859–mai/1863 img 205–406, abr/1865– img 407–702, set/1875–jan/1883 img 703–849 — **lacuna aparente jun/1863–mar/1865**); Casamentos 1829–1884 (DGS 004531698, texto completo) e 1884–1924 (DGS 004531699); Óbitos 1869–1943 (DGS 004531701, **só imagem**, 774 imagens).
+- **Baependi, Santa Maria** (olib:1483174), online: Óbitos jan/1919–out/1940 (**DGS 004352181**, texto completo) e dez/1940–set/1950 (DGS 004352206). Processos matrimoniais 1856–1865 restritos, lacuna 1865–1886.
+- **Pouso Alto, Nossa Senhora da Conceição** (koha:29604), online: Batismos 1830–1904 desordenados e 1865–1889 (DGS 004666943, só imagem); Casamentos 1844–1890 desordenados (**DGS 004666945**, texto completo). Item novo (olib:1483193): processos matrimoniais LPM12a 1865–1879 (DGS 004384143) e LPM12b 1878–1889 (DGS 004384223), texto completo; óbitos 1919–1924 e 1941–1947 só imagem.
+- **Campanha, Santo Antônio** (koha:28565), online: Batismos 1850–1867/1870–1887 (DGS 004531691, texto completo), Casamentos 1861–1906 (DGS 004532807).
+- **Registro civil** de Baependi (koha:560064) e Pouso Alto (koha:616174): **restrito a Centro FamilySearch/biblioteca afiliada**, índice pesquisável online. Óbitos civis Baependi 1889–1933 DGS 008159293; Pouso Alto 1881–1932 DGS 008160205.
+- **Texto completo dentro de Batismos Baependi DGS 004531696:** "Guilhermina" 72 resultados; "Brandi" 2 (batismo 1879, filho legítimo de Nicolas Brandi e Anna Silveira — identificar a criança; e padrinhos Nicoláo Brandi/Anna da Silva, 1860/1862); "Brandam" 1 (filha legítima de Nicolau Brandam e Dona Ana, compatível com Gervazia 1865); "Silveria" 180.
+- Busca de Registros **logado** é difusa e só traz ela como mãe nos batismos dos filhos; nenhum batismo/casamento/óbito dela como principal no topo.
+- Adrian já escreveu a paróquias e cartórios sem resposta; Campanha pede data exata (que é justamente o que se procura). Com os livros online, a busca pode ser feita direto nas imagens/texto completo, sem depender das paróquias.
+
 
 ## O que sabemos com certeza
 
