@@ -2,11 +2,35 @@
 tipo: estrategia
 pessoa: "[[Documentos Maria Guilhermina|Maria Guilhermina Brandi]]"
 objetivo: Encontrar registro de batismo e óbito
-atualizado: 2026-03-28
+atualizado: 2026-12-14
 tags: [estrategia, busca, batismo, baependi]
 ---
 
 # 📋 Estratégia de Busca — Maria Guilhermina Brandi
+
+---
+
+## 🔄 Atualização de 14/12/2026 — inventários, cronologia e novas rotas
+
+### Processos patrimoniais (inventários) — busca negativa registrada
+- Conferidas em 14/12/2026 as listas de inventários do **Minhas Origens** para **Baependi, Campanha e Cristina**: **nenhum Brandi, nenhum Paulino José dos Santos e nenhuma Maria Guilhermina**. As Guilherminas de Baependi são outras pessoas.
+  - Baependi: https://www.minhasorigens.com.br/inventarios/baependi
+  - Campanha: https://www.minhasorigens.com.br/inventarios/campanha
+  - Cristina: https://www.minhasorigens.com.br/inventarios/cristina
+- Interpretações possíveis (não confirmadas): (1) não houve inventário — família sem bens a partilhar não gerava processo patrimonial; (2) eventual inventário foi na **comarca de Pouso Alto** (criada em 1878; Matilde casou lá em 1891 e Custódio era dado como natural de lá), que não está nessas listas; (3) a lista de Baependi vai só até cerca de 1912 e Maria Guilhermina estava viva em 1919.
+- **Nova rota patrimonial:** o Arquivo Permanente do TJMG (COARPE) guarda acervos judiciais históricos das comarcas mineiras, incluindo livros-índice de inventários, e recebe pedidos de pesquisa por e-mail (**coarpe@tjmg.jus.br**), normalmente respondendo com documento digitalizado. Plataforma de descrição: **Acervo Minas Justiça** — https://acervominasjustica.tjmg.jus.br/ . Pedir busca de inventário/testamento de Paulino José dos Santos (óbito entre nov/1909 e jul/1912), Maria Guilhermina Brandi (óbito após 1919) e Nicola Brandi, nas comarcas de Baependi e Pouso Alto.
+
+### ⚠️ Revisão crítica da cronologia (não tratar inferência como fato)
+- A janela de nascimento **1862–1863** é inferência: Gervazia ter nascido em 17/02/1864 **não obriga** Maria Guilhermina a ser mais velha que ela.
+- Se Matilde nasceu mesmo ~1875, Maria teria sido mãe aos 12–13 anos e Paulino pai aos ~15 — sinal de que alguma idade/data está errada **ou** de que a filiação dela a Nicola + Anna ainda é hipótese. O óbito de Custódio (1941) confirma os pais **dele**; não prova, sozinho, que Maria Guilhermina era irmã dele.
+- Batismo tardio era padrão na família (Gervazia: nascida fev/1864, batizada mai/1865). Logo, o **livro** do batismo dela pode ser anos depois do nascimento.
+
+### Janelas de busca ampliadas (substituem as janelas estreitas abaixo)
+- **Batismo dela:** livros de Nossa Senhora do Monserrate (Baependi) e de Nossa Senhora da Conceição (Pouso Alto), **1862–1870**, procurando só por Maria / Guilhermina / Baptista, filha de Nicola/Nicolau/Nicolao Brandi/Brande/Brandam e Ana/Anna Silvéria (de Paula Pereira / da Silveira).
+- **Casamento com Paulino:** Baependi **e Pouso Alto**, **1873–1879**. Antes, conferir nos batismos dos filhos se eles foram registrados como **"filhos legítimos"** — se foram, houve casamento na Igreja em algum lugar; se "naturais", talvez nunca tenha havido casamento formal.
+- **Óbito dela (após 1919):** já é era do **registro civil** — buscar óbito civil em Baependi, Pouso Alto, Itanhandu e Andrelândia (1919–1945), inclusive na coleção FamilySearch "Brasil, Minas Gerais, Registro Civil". Óbito civil costuma trazer idade, filiação e cônjuge — pode resolver o ano de nascimento.
+- **Arquivo Eclesiástico da Diocese de Campanha:** os livros paroquiais antigos da região (Baependi, Pouso Alto) podem estar na Cúria Diocesana de Campanha, não só na paróquia.
+
 
 ## O que sabemos com certeza
 
@@ -166,7 +190,8 @@ Ao buscar, sempre testar estas variações:
 
 | Data | Plataforma | Termos usados | Resultado |
 |------|-----------|---------------|-----------|
-| — | — | — | — |
+| 2026-12-14 | Minhas Origens (inventários Baependi/Campanha/Cristina) | Brandi, Guilhermina, Paulino José dos Santos, Nicola | Nenhum resultado para a família |
+| 2026-12-14 | Web (busca geral) | "Maria Guilhermina Brandi", variações Brantes/Brandy/Baptista, Paulino + Baependi/Pouso Alto, Nicola/Nicolau Brandam | Nenhum documento novo; resultados dominados por homônima contemporânea |
 
 *(Adicione aqui cada busca que você realizar para não repetir esforço)*
 
