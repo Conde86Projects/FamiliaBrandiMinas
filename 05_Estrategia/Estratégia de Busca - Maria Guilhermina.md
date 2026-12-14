@@ -49,6 +49,14 @@ tags: [estrategia, busca, batismo, baependi]
 - **Óbito dela não encontrado** por texto completo nos Óbitos Santa Maria 1919–1940/1940–1950. Óbitos Monserrate 1869–1943 (DGS 004531701) é só imagem: 1909–1912 ≈ imagens 535–575; 1919–1930 ≈ imagens 650–710 — folheação visual em andamento.
 - Campanha (batismos/casamentos Santo Antônio): nenhum registro da família por texto completo.
 
+### 📖 Folheação visual e índices (14/12/2026, terceira rodada)
+- **Óbitos Monserrate DGS 004531701 folheados:** imagens 535–575 (nov/1908–dez/1912) sem Paulino José dos Santos; imagens 650–710 (dez/1918–mai/1929, saltando para 1940 — **anos 1930 ausentes nesse trecho**) sem Maria Guilhermina. Óbito dela pode estar nos anos 1930 ou em outra paróquia/cartório (Itanhandu, Andrelândia, Pouso Alto).
+- **Casamentos Baependi 1884–1924 (DGS 004531699):** nenhum casamento tardio dela com Paulino; ela aparece como mãe em casamentos de filhos (1916) e um casamento de filho em 1912 já indica Paulino falecido (ARK .../9Q97-Y338-525). Nova irmã colateral: **Amalia Brandi**, filha de Nicolao e Anna.
+- **Batismos Baependi 1874–1934 (DGS 004016067):** nenhum batismo tardio dela; ela só aparece como mãe.
+- **Índice do registro civil:** zero para Paulino (1909–1912) e para ela (1919–1933) em Baependi e Pouso Alto, nas combinações testadas.
+- **Batismos Pouso Alto DGS 004666943:** material desordenado/fragmentado (557 imagens nos itens 2+3, metadado do visualizador rotula errado como "Varginha óbitos"); 1862–1870 não se isola num intervalo curto — folheação completa ainda pendente.
+- **Pedro Brandi:** casou 23/04/1890 no Congonhal com Isabel Maria da Conceição; filho legítimo de **Nicolau Brando** e Anna (sobrenome da mãe incerto no OCR, conferir na imagem) — compatível com irmão dela. ARK https://www.familysearch.org/ark:/61903/3:1:939V-3L95-Q5
+
 
 ## O que sabemos com certeza
 
