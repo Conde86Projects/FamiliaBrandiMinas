@@ -79,7 +79,7 @@ tags: [estrategia, busca, batismo, baependi]
 - Silveria Brande: óbito 22/10/1873 em Baependi, pais Nicolau Brande e Anna Silveria (ARK https://www.familysearch.org/ark:/61903/1:1:QG6C-DC2D); idade não confirmada na imagem.
 - Casamento civil dela com Paulino: nenhuma correspondência no índice civil de Pouso Alto/Baependi/Andrelândia (1889–1912).
 - Varredura Pouso Alto segue parcial por lentidão do visualizador; imagens bloqueadas 106–109, 179–180, 310–313. Restam sem leitura integral trechos dos batismos e dos óbitos 1919–1924.
-- **Próximo passo forte:** e-mail ao Arquivo Permanente do TJMG (COARPE, coarpe@tjmg.jus.br) pedindo inventário/testamento de Paulino José dos Santos (†1909–1912), Maria Guilhermina Brandi (†depois de 1919) e Nicolau Brandi (†antes de 1902), comarcas de Baependi e Pouso Alto. Rascunho preparado em 14/12/2026, aguardando revisão/envio de Adrian.
+- **Próximo passo forte:** e-mail ao Arquivo Permanente do TJMG (COARPE, coarpe@tjmg.jus.br) pedindo inventário/testamento de Paulino José dos Santos (†1909–1912), Maria Guilhermina Brandi (†depois de 1919) e Nicolau Brandi (†antes de 1902), comarcas de Baependi e Pouso Alto. E-mail enviado em 15/12/2026 pelo Gmail de Adrian, com aprovação dele. Aguardando resposta do COARPE.
 
 
 ## O que sabemos com certeza
