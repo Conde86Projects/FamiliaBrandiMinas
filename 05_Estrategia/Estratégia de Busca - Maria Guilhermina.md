@@ -87,6 +87,8 @@ tags: [estrategia, busca, batismo, baependi]
 
 - **Pais de Nicola na Itália (frente aberta 15/12/2026):** livros de nascimento de Policastro Bussentino e Santa Marina no FamilySearch têm lacuna 1826–1854, justamente o período provável; imagens do stato civile de Salerno bloqueadas na conta, índice pesquisável. Candidato nominal: Nicola Brandi nasc. 1833 em Sapri, filho de Giovanni Brandi e Maria Galetta — mas com óbito em Rieti em 1918, conflito sério, não identificado. Núcleos Brandi na diocese: Policastro, Santa Marina (Luigi Brandi + Antonia Giudice, filhos 1833/1835), Sapri (Giovanni Brandi + Maria Galetta), Torraca (Brande). Homônimo de 19/07/1844 é de Potenza, filho de Domenico Brandi e Ordelia Caino — fora da diocese. Próximos passos: Portal Antenati (Sapri 1833 e 1841–1843), processo de estado livre do casamento de 1861, óbito de 1914 no Rio lançado na árvore.
 
+- **Portal Antenati (15/12/2026):** nascimento localizado em Sapri — **Francesco Nicola Brandi, nasc. 02/05/1835**, filho de **Giovanni Brandi** (30 anos, ramaio/calderaria) e **Maria Galetta/Galletta/Gallotti** (22 anos); irmão mais velho Biagio Antonio Brandi, nasc. 17/01/1832 em Sapri, mesmos pais. Ato: https://antenati.cultura.gov.it/ark:/12657/an_ua1959047/w1r4zjO — **RESSALVA:** esse Nicola de Sapri morreu em 06/05/1918 em Bacugno, Posta (Rieti), calderaio, estado civil ignorado no ato; a identidade com o Nicola do Brasil NÃO está provada e conflita com "já falecidos" em 1902. Tratar Giovanni + Maria Galetta como pais do candidato de Sapri, não ainda como pais confirmados do Nicola brasileiro.
+
 
 ## O que sabemos com certeza
 
