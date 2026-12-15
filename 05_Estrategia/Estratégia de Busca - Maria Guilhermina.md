@@ -67,6 +67,10 @@ tags: [estrategia, busca, batismo, baependi]
 - **Batismos Pouso Alto DGS 004666943:** páginas fora de ordem, anos misturados; intervalos examinados (110–113, 115, 140, 165, 190, 215, 240, 265, 290, 296–302, 340, 390, 440) sem o batismo dela; varredura restante em andamento. Imagens 106–109 bloqueadas.
 - Óbitos Pouso Alto 1919–1924: amostragem inicial sem ela; varredura das margens em andamento. Índice civil de Andrelândia: candidatos Guilhermina todos jovens demais para ser ela.
 
+- **Felisardo Brandi confirmado irmão:** bat. 20/08/1871 em Baependi como Felizardo Brande (mãe indexada "Anna Pereira"); casamento civil 23/12/1891 em Pouso Alto com Anna Carolina Ferreira Gomes, pais Nicolau Brandi e Anna Silveria Brandi. ARKs https://www.familysearch.org/ark:/61903/1:1:XVQ5-MVR e https://www.familysearch.org/ark:/61903/1:1:62WB-4JZ8
+- Andrelândia: batismo de Paulo e de outros filhos do casal não localizados por texto completo/índice; índice civil de óbitos negativo para ela e para Paulino (candidata Guilhermina Maria de Jesus †1929 nasceu em 1871, é outra mulher).
+- Varredura Pouso Alto avançou (imagens 114, 116–126, 141–152, 303–309, 315–316 examinadas, sem o batismo dela; imagens 310–313 restritas). Óbitos Pouso Alto 1919–1924: amostragem ampliada, ainda sem ela; varredura completa em andamento.
+
 
 ## O que sabemos com certeza
 
