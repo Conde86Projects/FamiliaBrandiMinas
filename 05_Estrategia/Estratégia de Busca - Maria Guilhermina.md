@@ -71,6 +71,10 @@ tags: [estrategia, busca, batismo, baependi]
 - Andrelândia: batismo de Paulo e de outros filhos do casal não localizados por texto completo/índice; índice civil de óbitos negativo para ela e para Paulino (candidata Guilhermina Maria de Jesus †1929 nasceu em 1871, é outra mulher).
 - Varredura Pouso Alto avançou (imagens 114, 116–126, 141–152, 303–309, 315–316 examinadas, sem o batismo dela; imagens 310–313 restritas). Óbitos Pouso Alto 1919–1924: amostragem ampliada, ainda sem ela; varredura completa em andamento.
 
+- **Lista de filhos de Nicola + Anna pelo índice:** Maria Guilhermina, Gervazia (1865), Felisardo (1870/1871), Maria (1871), **Silveria Brande (†1873, Baependi)**, Anna/Anna Maria (1874/1875, cônjuge Oliviro Silva Ramos), Ignez (1879), Custódio (1882, †1941 Mogi das Cruzes), Amalia (sem batismo indexado), Pedro, e possível **Miguel Brandi (nasc. 1890, †1955 Mogi das Cruzes)** — verificar se filho ou neto.
+- Óbitos de Nicola e Anna (antes de 1902) não identificados no índice; casamento civil dela com Paulino (1889–1912) sem correspondência no índice.
+- Varredura Pouso Alto: imagens 127–130, 153–156, 317–320 também sem o batismo dela; restam 131–139, 157–164, 166–189, 321–339. Visualizador lento/borrado em várias páginas.
+
 
 ## O que sabemos com certeza
 
