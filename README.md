@@ -7,7 +7,7 @@ Este repositório contém os arquivos de pesquisa e documentação genealógica 
 ## 🚨 Status da Investigação (atualizado em 14/12/2026)
 - ✅ **Casamento dos pais** — 20/11/1861, no Congonhal: "Nicolao **Blandi**, Italiano, **do Bispado de Policastro**" e Anna Silvéria (assento localizado na imagem do livro da Monserrate).
 - ✅ **Filhos de Maria Guilhermina (1879–1898)** — registros de descendentes diretos encontrados em Baependi.
-- ✅ **Irmãos dela localizados nos livros** — Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879, com Maria Guilhermina como madrinha), Amalia, Custódio (1882) e provavelmente Pedro Brandi (casou em 1890 no Congonhal).
+- ✅ **Irmãos dela localizados nos livros** — Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879, com Maria Guilhermina como madrinha), Amalia (casou em 1902, pais já falecidos), Custódio (1882), Pedro Brandi (casou em 1890 no Congonhal, filiação confirmada) e possivelmente Felisardo Brandi (bat. 1870 em Pouso Alto).
 - 🔴 **Batismo de Maria Guilhermina** — **Em busca**. Não está no texto completo do livro de batismos da Monserrate, que tem lacuna aparente de jun/1863 a mar/1865; próxima frente: batismos desordenados de Pouso Alto.
 - ⚠️ **Casamento de Maria Guilhermina com Paulino** — Não localizado nos livros de Baependi (1829–1924), Pouso Alto (1844–1890) nem nos processos matrimoniais de Pouso Alto (1865–1889).
 - ⚠️ **Óbito de Maria Guilhermina** — Não localizado (viva até 1919; óbitos da Monserrate folheados até mai/1929, anos 1930 ausentes nesse trecho; Santa Maria 1919–1950 sem resultado). Próxima frente: anos 1930, Itanhandu e Andrelândia.
@@ -22,7 +22,7 @@ Este repositório contém os arquivos de pesquisa e documentação genealógica 
 
 ### Geração 2 — Foco da Pesquisa
 - 🔴 **Maria Guilhermina Brandi** — Investigação Ativa.
-- **Irmãos documentados:** Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879), Amalia, Custódio (1882) e provavelmente Pedro Brandi (casou em 1890).
+- **Irmãos documentados:** Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879), Amalia (casou em 1902), Custódio (1882), Pedro Brandi (casou em 1890) e possivelmente Felisardo Brandi (bat. 1870).
 
 ### Geração 3 — Filhos Confirmados / Ramificações
 | # | Nome | Evento | Data |

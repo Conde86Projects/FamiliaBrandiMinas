@@ -57,6 +57,16 @@ tags: [estrategia, busca, batismo, baependi]
 - **Batismos Pouso Alto DGS 004666943:** material desordenado/fragmentado (557 imagens nos itens 2+3, metadado do visualizador rotula errado como "Varginha óbitos"); 1862–1870 não se isola num intervalo curto — folheação completa ainda pendente.
 - **Pedro Brandi:** casou 23/04/1890 no Congonhal com Isabel Maria da Conceição; filho legítimo de **Nicolau Brando** e Anna (sobrenome da mãe incerto no OCR, conferir na imagem) — compatível com irmão dela. ARK https://www.familysearch.org/ark:/61903/3:1:939V-3L95-Q5
 
+### 🌙 Rodada de 14/12/2026 à noite — Itanhandu, Andrelândia e colaterais
+- **Itanhandu:** catálogo só tem paroquiais a partir de 1906 e óbitos só de 1945 em diante; sem registro civil no catálogo. Negativo estrutural para batismo/casamento/óbito dela ali.
+- **Andrelândia:** paroquiais online com texto completo (batismos DGS 004644140/004644141, com lacuna 1853–1868; casamentos 1844–1927 DGS 004644142; sem óbitos paroquiais); civis 1889–1935 com índice online e imagem restrita a Centro (óbitos DGS 008160584). Nenhum Brandi/Brandam/Brande/Blandi relevante.
+- **Achado em Andrelândia:** casamento de **Paulo José dos Santos** com Thereza Suzana de Jesus, 22/07/1912, Capela do Rosário — ele, 24 anos, filho legítimo de **Paulino José dos Santos e Guilhermina Maria de Jesus**, nascido/batizado em Andrelândia (~1887–1888). Mãe grafada sem "Brandi". ARK https://www.familysearch.org/ark:/61903/3:1:939N-G495-1G
+- **Amalia Brandi confirmada:** casou 15/09/1902 em Baependi com Arlindo de Figueiredo Torres; filha legítima de Nicolão Brandi e Anna Silveria da Silveira, **já falecidos** em 1902. ARK https://www.familysearch.org/ark:/61903/3:1:9Q97-Y338-5FL
+- **Pedro Brandi confirmado irmão:** casamento 23/04/1890, Congonhal, "filho legitimo de Nicolau Brandi e Anna Silveria Brandi" (conferido na imagem ampliada).
+- **Novo possível irmão:** índice aponta **Felisardo Brandi**, batizado em 1870 em Pouso Alto — confirmar filiação.
+- **Batismos Pouso Alto DGS 004666943:** páginas fora de ordem, anos misturados; intervalos examinados (110–113, 115, 140, 165, 190, 215, 240, 265, 290, 296–302, 340, 390, 440) sem o batismo dela; varredura restante em andamento. Imagens 106–109 bloqueadas.
+- Óbitos Pouso Alto 1919–1924: amostragem inicial sem ela; varredura das margens em andamento. Índice civil de Andrelândia: candidatos Guilhermina todos jovens demais para ser ela.
+
 
 ## O que sabemos com certeza
 
