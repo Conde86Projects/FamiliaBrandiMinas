@@ -289,3 +289,20 @@ Ao buscar, sempre testar estas variações:
 - ✅ **Maria Guilhermina Brande** ("Clementina" riscado e corrigido no assento), madrinha da neta Maria (n. 19/03/1912, bat. 05/07/1912, Capela do Bom Jesus da Lage), filha de Paulino José dos Santos (filho) e Isabel Maria da Conceição. Livro Santa Maria de Baependi 1910–1926, DGS 106738712, imagem 24. ARK: https://www.familysearch.org/ark:/61903/3:1:3QHV-V38R-R94M-F
 - ✅ **Maria Guilhermina Brantes**, madrinha de José (n. 17/05/1913, bat. 15/06/1913, Capela do Bom Jesus da Lage), filho de Antonio **Braulino** Brantes e Selbatina Maria de Jesus. Mesmo livro, imagem 33. ARK: https://www.familysearch.org/ark:/61903/3:1:3QHV-J38R-R9QL-D
 - Rede dela na Lage/Santa Maria de Baependi em 1912–1913 reforça procurar o óbito também em Baependi, com as grafias **Brande/Brandes/Brantes** (além de Brandi/Blandi/Brandam/Brandina).
+
+---
+
+## 🗺️ Lugares já consultados e respostas (para quem for ajudar não repetir)
+
+| Lugar | Quando | O que foi pedido | Resposta |
+|---|---|---|---|
+| COARPE/TJMG (Arquivo Permanente) | 15–16/12/2026 | Inventários de Paulino, Maria Guilhermina e Nicolau em Baependi/Pouso Alto | Pedidos só pelo formulário oficial (e-mail é desconsiderado); documentação integral sem custo; fila ~30 dias. Repositório digital pesquisado: sem Brandi/Paulino; candidato Guilhermina Maria de Jesus + Joaquim Antônio de Souza, inventário Pouso Alto 1909, processo 63701427 — acesso solicitado, aguardando |
+| COARPE/TJMG | 18/12/2026 | Onde está a listagem da comarca de Baependi | A documentação histórica de Baependi **ainda não foi recolhida** pela COARPE; sem planilhas/índices dessa comarca |
+| Secretaria da Vara Única de Baependi (bad1secretaria@tjmg.jus.br) | 18/12/2026 | Índices de inventários/testamentos antigos pelos três nomes | Processos anteriores a 1950 transferidos ao **IPHAN de São João del-Rei**; consultaram livro de inventários/arrolamentos e sistema: nada em nome dos três |
+| Arquivo Histórico do IPHAN, São João del-Rei (arquivo.sjdr@iphan.gov.br) | 18/12/2026 | Busca nos índices do fundo da Comarca de Baependi (meados séc. XIX–séc. XX) pelos três nomes, com variantes Brande/Brandes/Brantes/Blandi | Aguardando resposta. Acesso ao acervo: gratuito, presencial, com agendamento, seg–sex 8h–12h, Rua Hermílio Alves 52 |
+| FamilySearch (índice logado) | 17/12/2026 | Óbito "Maria Brandina", cônjuge Paulino, Itanhandu/Pouso Alto/Baependi 1919–1945 | Não reencontrado. Único candidato com cônjuge Paulino José dos Santos: Rita Maria de Jesus, †08/05/1933 São Lourenço, imagem restrita a Centro FamilySearch — conferir, não identificar |
+| FamilySearch (livros abertos) | 14–18/12/2026 | Batismo, casamento e óbito dela; rede familiar | Batismo/casamento/óbito não localizados. Achados: madrinha na Capela do Bom Jesus da Lage em 1912 (Brande) e 1913 (Brantes). Livros civis de óbito restritos a centro — visita ao Centro de Três Corações planejada para janeiro/2027 |
+| Minhas Origens (inventários Baependi/Campanha/Cristina) | 14/12/2026 | Brandi, Guilhermina, Paulino, Nicola | Nenhum resultado para a família |
+| Acervo Minas Justiça (TJMG) | 14/12/2026 | Brandi, Guilhermina, Paulino José dos Santos, Nicola Brandi | Sistema indisponível na época — repetir os termos |
+
+**Resumo da rota patrimonial:** COARPE não tem Baependi → Fórum de Baependi não guarda os processos antigos → acervo anterior a 1950 está no IPHAN de São João del-Rei. Não repetir pedidos ao COARPE/fórum pelos mesmos nomes; a frente aberta é o IPHAN e o processo candidato 63701427 no COARPE.
