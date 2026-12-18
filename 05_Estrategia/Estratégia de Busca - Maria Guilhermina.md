@@ -265,3 +265,27 @@ Ao buscar, sempre testar estas variações:
 - [Acervo Digital MG](https://www.siaapm.cultura.mg.gov.br/)
 - [Genealogia de Imigrantes Italianos em MG](https://www.istitutobrasile.com.br/)
 
+
+---
+
+## 🔄 Atualização de 16–18/12/2026 — COARPE, "Maria Brandina" e achados na Lage
+
+### COARPE/TJMG
+- Resposta humana em 16/12/2026: pedidos só pelo formulário oficial; documentação integral **sem custo**; fila de ~30 dias; um formulário por documento; repositório digital das comarcas para localizar número/caixa/localização.
+- Repositório pesquisado: **não há planilha de Baependi** (vai de Arcos a Belo Horizonte) nem de Pouso Alto (processos de Pouso Alto estão na planilha de **São Lourenço**).
+- Nenhum Paulino José dos Santos, nenhum Brandi/Brande/Blandi, nenhum Nicolau Brandi nas planilhas examinadas (São Lourenço/Pouso Alto, Aiuruoca, Lambari, Três Corações).
+- Candidato: **"GUILHERMINA MARIA DE JESUS, JOAQUIM ANTÔNIO DE SOUZA"**, inventário *Pouso Alto*, distribuição 13/09/1909, processo **63701427**, caixa 13954, localização 4.3.13.9.7.8. Ressalva: 1909 é anterior à morte dela (viva em 1919); pode ser ela como parte viva ou homônima. Acesso solicitado pelo formulário em 16/12/2026.
+- Também perguntado ao COARPE onde está a listagem de Baependi. Aguardando respostas substantivas (cópias automáticas do formulário não são resposta).
+
+### Pista "Maria Brandina" (memória de Adrian)
+- Adrian recordou um óbito de "Maria Brandina" em Pouso Alto ou Itanhandu, esposo já falecido em/por volta de 1929 (ambiguidade: 1929 pode ser o ano do óbito dela ou quando o esposo já constava falecido). Itanhandu é onde a filha Mathilde morreu.
+- Busca logada completa no FamilySearch em 17/12/2026 (matriz Brandina/Blandina, cônjuge Paulino, Itanhandu/Pouso Alto/Baependi, 1919–1945): **não reencontrado**.
+- Único candidato com cônjuge exatamente "Paulino José dos Santos": **Rita Maria de Jesus**, óbito 08/05/1933, São Lourenço, 80 anos, imagem restrita a Centro FamilySearch (DGS 008107179, imagem 114). Identidade **não confirmada** — conferir imagem, não identificar.
+- Óbitos paroquiais de Pouso Alto 1919–1924 folheados pelas margens: nenhum identificável. Lacuna paroquial de Pouso Alto 1925–1941; Itanhandu sem óbitos paroquiais antes de 1945. Livros civis de óbito de São Lourenço/Pouso Alto restritos a centro/biblioteca afiliada.
+- Decisão de Adrian: visita ao Centro FamilySearch de Três Corações (Av. Nestlé 1420) **em janeiro**, depois da viagem.
+
+### Achados de Adrian em 18/12/2026 (madrugada)
+- ❌ Homônima descartada: Maria Guilhermina **Brander** (índice lê Brandes), madrinha de Elysa em 20/03/1905, Bonito-PE. Não é a pentavó.
+- ✅ **Maria Guilhermina Brande** ("Clementina" riscado e corrigido no assento), madrinha da neta Maria (n. 19/03/1912, bat. 05/07/1912, Capela do Bom Jesus da Lage), filha de Paulino José dos Santos (filho) e Isabel Maria da Conceição. Livro Santa Maria de Baependi 1910–1926, DGS 106738712, imagem 24. ARK: https://www.familysearch.org/ark:/61903/3:1:3QHV-V38R-R94M-F
+- ✅ **Maria Guilhermina Brantes**, madrinha de José (n. 17/05/1913, bat. 15/06/1913, Capela do Bom Jesus da Lage), filho de Antonio **Braulino** Brantes e Selbatina Maria de Jesus. Mesmo livro, imagem 33. ARK: https://www.familysearch.org/ark:/61903/3:1:3QHV-J38R-R9QL-D
+- Rede dela na Lage/Santa Maria de Baependi em 1912–1913 reforça procurar o óbito também em Baependi, com as grafias **Brande/Brandes/Brantes** (além de Brandi/Blandi/Brandam/Brandina).

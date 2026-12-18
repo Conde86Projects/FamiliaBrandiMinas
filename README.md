@@ -4,14 +4,14 @@
 
 Este repositório contém os arquivos de pesquisa e documentação genealógica da Família Brandi (estruturados a partir de arquivos `.md` do Obsidian). Incluímos aqui todas as ramificações conhecidas da família, irmãos, tios e descendentes associados.
 
-## 🚨 Status da Investigação (atualizado em 14/12/2026)
+## 🚨 Status da Investigação (atualizado em 18/12/2026)
 - ✅ **Casamento dos pais** — 20/11/1861, no Congonhal: "Nicolao **Blandi**, Italiano, **do Bispado de Policastro**" e Anna Silvéria (assento localizado na imagem do livro da Monserrate).
 - ✅ **Filhos de Maria Guilhermina (1879–1898)** — registros de descendentes diretos encontrados em Baependi.
 - ✅ **Irmãos dela localizados nos livros** — Gervazia (bat. 1865), Maria (nasc. 1871), Anna (bat. 1875), Ignez (bat. 1879, com Maria Guilhermina como madrinha), Amalia (casou em 1902, pais já falecidos), Custódio (1882), Pedro Brandi (casou em 1890 no Congonhal, filiação confirmada) e Felisardo Brandi (bat. 1871 em Baependi, casou em 1891 em Pouso Alto).
 - 🔴 **Batismo de Maria Guilhermina** — **Em busca**. Não está no texto completo do livro de batismos da Monserrate, que tem lacuna aparente de jun/1863 a mar/1865; próxima frente: batismos desordenados de Pouso Alto.
 - ⚠️ **Casamento de Maria Guilhermina com Paulino** — Não localizado nos livros de Baependi (1829–1924), Pouso Alto (1844–1890) nem nos processos matrimoniais de Pouso Alto (1865–1889).
-- ⚠️ **Óbito de Maria Guilhermina** — Não localizado (viva até 1919; óbitos da Monserrate folheados até mai/1929, anos 1930 ausentes nesse trecho; Santa Maria 1919–1950 sem resultado). Próxima frente: anos 1930, Itanhandu e Andrelândia.
-- ⚠️ **Inventários/processos patrimoniais** — Nenhum Brandi/Paulino/Maria Guilhermina nas listas de Baependi, Campanha e Cristina (Minhas Origens); eventual inventário pode estar na comarca de Pouso Alto (arquivo do TJMG/COARPE).
+- ⚠️ **Óbito de Maria Guilhermina** — Não localizado (viva até 1919). Em 18/12/2026 Adrian achou ela como madrinha na Capela do Bom Jesus da Lage em 1912 (grafada **Brande**) e 1913 (**Brantes**), livro Santa Maria de Baependi. Busca do óbito deve testar Brande/Brandes/Brantes; livros civis restritos a Centro FamilySearch (visita a Três Corações em janeiro).
+- ⚠️ **Inventários/processos patrimoniais** — COARPE respondeu em 16/12/2026 (grátis, fila ~30 dias). No repositório digital: nenhum Brandi/Paulino; candidato é o inventário de Pouso Alto de 1909 de Guilhermina Maria de Jesus + Joaquim Antônio de Souza (processo 63701427), acesso solicitado. Não há listagem de Baependi no repositório — perguntado ao COARPE.
 - 📋 Detalhes, fontes e log de buscas: [Estratégia de Busca — Maria Guilhermina](05_Estrategia/Estratégia%20de%20Busca%20-%20Maria%20Guilhermina.md)
 
 ## 🌳 Árvore Genealógica e Ramificações
