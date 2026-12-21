@@ -306,3 +306,8 @@ Ao buscar, sempre testar estas variações:
 | Acervo Minas Justiça (TJMG) | 14/12/2026 | Brandi, Guilhermina, Paulino José dos Santos, Nicola Brandi | Sistema indisponível na época — repetir os termos |
 
 **Resumo da rota patrimonial:** COARPE não tem Baependi → Fórum de Baependi não guarda os processos antigos → acervo anterior a 1950 está no IPHAN de São João del-Rei. Não repetir pedidos ao COARPE/fórum pelos mesmos nomes; o IPHAN respondeu negativo em 21/12/2026; frentes abertas: processo candidato 63701427 no COARPE e Centro FamilySearch em janeiro/2027.
+
+### Tradição familiar — Vargem da Lage
+- Segundo a tradição da família (Adrian, 21/12/2026), Paulino e Maria Guilhermina viviam na **Vargem da Lage**, vilarejo perto de Baependi, na Serra da Mantiqueira, próximo a Gamarra.
+- Coerente com ela como madrinha na Capela do Bom Jesus da Lage em 1912 e 1913 (livro Santa Maria de Baependi).
+- Implicação: buscar óbito nos livros/cartório que atendiam a Vargem da Lage (Santa Maria de Baependi), grafias Brande/Brandes/Brantes; ausência de inventário compatível com família simples de vilarejo de serra, sem bens registrados a partilhar.
