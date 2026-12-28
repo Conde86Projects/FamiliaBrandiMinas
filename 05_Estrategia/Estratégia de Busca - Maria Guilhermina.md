@@ -327,3 +327,9 @@ Ao buscar, sempre testar estas variações:
 - Confirma Maria Guilhermina como mãe de Nicolau e esposa de Paulino, família ainda em Baependi em 1926. Não prova que ela estivesse viva em 1926 (avós são nomeados mesmo falecidos), mas reforça buscar o óbito em Baependi/Santa Maria nos anos seguintes, grafias Brande/Brandes/Brantes.
 - Registro anexado no FamilySearch em 28/12/2026 à Luisa, Nicolau e Maria Lina. Batismo da irmã Agnésia (1917) só nomeia os pais, sem avós.
 - Atenção a homônimas: Amalia da Silva Brandi dos Santos (n. 1912, filha de Nicolau+Maria Lina) é sobrinha de Analia/Amalia Brandi (filha de Nicola+Anna, casou Arlindo de Figueiredo Torres em 1902). Gerações diferentes, não fundir.
+
+### Mathilde ~1875 e nova janela de nascimento da Maria Guilhermina (28/12/2026)
+- Casamento civil Mathilde x Justo, Pouso Alto 17/07/1891: 16 anos declarados. Óbito Mathilde, maio/1963: 88 anos declarados. Ambos apontam nascimento ~1875. Perfil corrigido para cerca de 1875; batismo 20/01/1882 mantido como tardio (livro catalogado 1874-1875 sugere possível erro de indexação do ano).
+- Adrian tem a certidão original de óbito da Mathilde (Itanhandu) com mãe **Maria Guilhermina Brandi**: Mathilde é filha dela. O nome "Maria Baptistina Brandi da Silveira" no índice do batismo não prevalece sobre a certidão.
+- Consequência: Maria Guilhermina foi mãe ~1875 aos 14-16 anos, logo nasceu **1859-1861**, antes ou no ano do casamento de Nicola+Anna (20/11/1861, Congonhal).
+- Nova janela de busca do batismo: **1859-1862**, Congonhal/Baependi/Pouso Alto, inclusive como filha natural se anterior ao casamento dos pais. Janela antiga 1863-1865 fica secundária.
