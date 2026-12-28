@@ -319,3 +319,11 @@ Ao buscar, sempre testar estas variações:
 - Não confundir Maria Paulina Brandi (1898, filha de Paulino+Maria Guilhermina, casou Jovino Barbosa da Silva 11/09/1916) com Paulina Maria de Jesus (1901, filha de Justo+Mathilde, casou Lindolpho 23/10/1916).
 - Processo da dispensa provavelmente em: Baependi Santa Maria, Processos de consanguinidade LPCO-01-b 1898–1940 (DGS 4928649, restrito FS), Processos matrimoniais LPM-12-b 1901–1924 (DGS 4929269, restrito), ou Campanha Dispensa matrimonial LDM-01 1908–1926 (DGS 4929039, restrito). Acessível em Centro FamilySearch ou Cúria Diocesana de Campanha com data exata 23/10/1916.
 - Dois Lindolfos: Lindolfo de Jesus dos Santos (1881–1884, irmão de Justo) e Lindolpho Brandi dos Santos (1896–1966, filho de Maria Guilhermina).
+
+### Batismo da Luisa (1926) — Maria Guilhermina como avó paterna
+- Luisa da Silva Brandi dos Santos, n. 28/03/1926, bat. 12/05/1926, Nossa Senhora do Monserrate, Baependi/MG.
+- Pais: Nicolau Brandi dos Santos e Maria Lina da Silva.
+- Avós paternos nomeados no assento: **Paulino Brandi dos Santos e Maria Guilhermina Brandi**.
+- Confirma Maria Guilhermina como mãe de Nicolau e esposa de Paulino, família ainda em Baependi em 1926. Não prova que ela estivesse viva em 1926 (avós são nomeados mesmo falecidos), mas reforça buscar o óbito em Baependi/Santa Maria nos anos seguintes, grafias Brande/Brandes/Brantes.
+- Registro anexado no FamilySearch em 28/12/2026 à Luisa, Nicolau e Maria Lina. Batismo da irmã Agnésia (1917) só nomeia os pais, sem avós.
+- Atenção a homônimas: Amalia da Silva Brandi dos Santos (n. 1912, filha de Nicolau+Maria Lina) é sobrinha de Analia/Amalia Brandi (filha de Nicola+Anna, casou Arlindo de Figueiredo Torres em 1902). Gerações diferentes, não fundir.
