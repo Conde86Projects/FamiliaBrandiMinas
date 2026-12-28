@@ -311,3 +311,11 @@ Ao buscar, sempre testar estas variações:
 - Segundo a tradição da família (Adrian, 21/12/2026), Paulino e Maria Guilhermina viviam na **Vargem da Lage**, vilarejo perto de Baependi, na Serra da Mantiqueira, próximo a Gamarra.
 - Coerente com ela como madrinha na Capela do Bom Jesus da Lage em 1912 e 1913 (livro Santa Maria de Baependi).
 - Implicação: buscar óbito nos livros/cartório que atendiam a Vargem da Lage (Santa Maria de Baependi), grafias Brande/Brandes/Brantes; ausência de inventário compatível com família simples de vilarejo de serra, sem bens registrados a partilhar.
+
+### Dispensa de consanguinidade — Lindolpho x Paulina Maria (1916)
+- Assento 23/10/1916, Capela do Bom Jesus da Lage, Baependi (DGS 004531699, imagens 108–109, ARK 9Q97-Y338-5KJ): dispensa do impedimento de consanguinidade em 1.º grau atingente ao 2.º, pelo Bispo Diocesano.
+- Lindolpho Brandi dos Santos, 20, filho legítimo de Paulino José dos Santos e Maria Guilhermina Brandi; Paulina Maria de Jesus, 15, filha legítima de Justo José dos Santos e Mathilde Maria de Jesus. Tio e sobrinha.
+- Mesmo dia, mesma capela: Atilio José dos Santos x Maria da Conceição de Oliveira e Souza.
+- Não confundir Maria Paulina Brandi (1898, filha de Paulino+Maria Guilhermina, casou Jovino Barbosa da Silva 11/09/1916) com Paulina Maria de Jesus (1901, filha de Justo+Mathilde, casou Lindolpho 23/10/1916).
+- Processo da dispensa provavelmente em: Baependi Santa Maria, Processos de consanguinidade LPCO-01-b 1898–1940 (DGS 4928649, restrito FS), Processos matrimoniais LPM-12-b 1901–1924 (DGS 4929269, restrito), ou Campanha Dispensa matrimonial LDM-01 1908–1926 (DGS 4929039, restrito). Acessível em Centro FamilySearch ou Cúria Diocesana de Campanha com data exata 23/10/1916.
+- Dois Lindolfos: Lindolfo de Jesus dos Santos (1881–1884, irmão de Justo) e Lindolpho Brandi dos Santos (1896–1966, filho de Maria Guilhermina).
