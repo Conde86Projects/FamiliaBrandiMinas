@@ -345,3 +345,8 @@ Ao buscar, sempre testar estas variações:
 - Batismo imagem conferida: Matildes nascida 16/12/1881, batizada 20/01/1882 capela Santo Antonio de Piracicaba, filha legitima Paulino Jose dos Santos e Maria Baptista Brandi da Silveira, padrinhos Nicolao Brandi e Maria Jose dos Santos. ARK 3:1:S3HY-X3XS-L93. Titulo livro 1874-1875 erro catalogacao.
 - Casamento civil Justo+Mathilde 17/07/1896 Pouso Alto (foto livro fl144, assento seguinte julho 1896), nao 1891 indice. Idade declarada 16 diverge batismo (14,5); obito 88 em 1963 tambem diverge. Atilio 1897 fecha com 1896.
 - Conclusao anterior Mathilde ~1875 e Maria Guilhermina 1859-1861 fica SUPERADA. Maria Guilhermina volta janela ~1863-1865; candidata Maria 17/11/1860 segue possivel, menos apertada.
+
+### Curia de Campanha nao faz pesquisa (resposta 29/12/2026)
+- Mitra redirecionou para curia@diocesedacampanha.org.br. Curia respondeu 29/12 16:05: acervo digitalizado no FamilySearch, nao realizam pesquisas genealogicas nem buscas; emitem certidao a partir de registro localizado pelo solicitante, taxa R$ 164 com reconhecimento de firma. Acervo fisico = livros digitalizados.
+- Vale para dispensa 1916 e estado livre 1861: caminho e centro FamilySearch livros restritos. Nao perder tempo pedindo busca a Curia; so certidao com link localizado.
+- Manoel: sepultado 12/02/1879 Piracicaba, filho legitimo Paulino morador na Lagoa, mae nao nomeada. Casamento Paulino+Guilhermina 1876-1878 negativo indice/texto Baependi/Pouso Alto.
