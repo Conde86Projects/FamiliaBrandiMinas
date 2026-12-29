@@ -350,3 +350,7 @@ Ao buscar, sempre testar estas variações:
 - Mitra redirecionou para curia@diocesedacampanha.org.br. Curia respondeu 29/12 16:05: acervo digitalizado no FamilySearch, nao realizam pesquisas genealogicas nem buscas; emitem certidao a partir de registro localizado pelo solicitante, taxa R$ 164 com reconhecimento de firma. Acervo fisico = livros digitalizados.
 - Vale para dispensa 1916 e estado livre 1861: caminho e centro FamilySearch livros restritos. Nao perder tempo pedindo busca a Curia; so certidao com link localizado.
 - Manoel: sepultado 12/02/1879 Piracicaba, filho legitimo Paulino morador na Lagoa, mae nao nomeada. Casamento Paulino+Guilhermina 1876-1878 negativo indice/texto Baependi/Pouso Alto.
+
+### Francisco Antonio Brande, padrinho 1875, candidato a irmao de Nicola (29/12/2026)
+- Batismo Anna 18/04/1875 Piracicaba: padrinhos Francisco Antonio Brande por procuracao Geraldo Rodrigues dos Santos e Marianna Justina de Souza (mae de Paulino, confirmada). Familias Brandi/Santos compadres antes casamento Paulino+Guilhermina.
+- Candidato: Francesco Antonio Brandi L1H6-6NY, n.1844 Torraca Salerno, filho Domenico Brando e Serafina Viggiano, casado Rita de Cassia Goncalves, Belmiro Braga/Juiz de Fora/Volta Grande, obito 1912. Idade/italianidade/distancia (procuracao) compativeis. SEM documento ligando a Nicola. Se irmao, pais Nicola = Domenico e Serafina. Nao fechar.
