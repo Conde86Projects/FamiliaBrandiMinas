@@ -340,3 +340,8 @@ Ao buscar, sempre testar estas variações:
 - Data cai na janela nova 1859-1861 (Mathilde ~1875). Candidata forte pela data, identidade NAO provada: Maria sem sobrenome/pais nao se identifica so pelo nome.
 - ARK: https://www.familysearch.org/ark:/61903/3:1:9Q97-Y338-XC5?i=278&cc=1500708&groupId=1500708&lang=pt (filme DGS 004531696, imagem 278)
 - Proximo passo: cruzar padrinhos Jose de Seixas Baptista e Maria Custodia de Seixas Rabello com Nicola/Anna e com padrinhos dos irmaos.
+
+### CORRECAO Mathilde 1881, casamento 1896 (29/12/2026, pista do irmao Sandro)
+- Batismo imagem conferida: Matildes nascida 16/12/1881, batizada 20/01/1882 capela Santo Antonio de Piracicaba, filha legitima Paulino Jose dos Santos e Maria Baptista Brandi da Silveira, padrinhos Nicolao Brandi e Maria Jose dos Santos. ARK 3:1:S3HY-X3XS-L93. Titulo livro 1874-1875 erro catalogacao.
+- Casamento civil Justo+Mathilde 17/07/1896 Pouso Alto (foto livro fl144, assento seguinte julho 1896), nao 1891 indice. Idade declarada 16 diverge batismo (14,5); obito 88 em 1963 tambem diverge. Atilio 1897 fecha com 1896.
+- Conclusao anterior Mathilde ~1875 e Maria Guilhermina 1859-1861 fica SUPERADA. Maria Guilhermina volta janela ~1863-1865; candidata Maria 17/11/1860 segue possivel, menos apertada.
