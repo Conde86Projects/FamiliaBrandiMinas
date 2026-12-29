@@ -333,3 +333,10 @@ Ao buscar, sempre testar estas variações:
 - Adrian tem a certidão original de óbito da Mathilde (Itanhandu) com mãe **Maria Guilhermina Brandi**: Mathilde é filha dela. O nome "Maria Baptistina Brandi da Silveira" no índice do batismo não prevalece sobre a certidão.
 - Consequência: Maria Guilhermina foi mãe ~1875 aos 14-16 anos, logo nasceu **1859-1861**, antes ou no ano do casamento de Nicola+Anna (20/11/1861, Congonhal).
 - Nova janela de busca do batismo: **1859-1862**, Congonhal/Baependi/Pouso Alto, inclusive como filha natural se anterior ao casamento dos pais. Janela antiga 1863-1865 fica secundária.
+
+### Candidata: Maria batizada 17/11/1860, pais em branco (achado de Adrian, 28-29/12/2026)
+- Assento: "Aos dezessete de Novembro de mil oito centos e sessenta, nesta Matriz de Baependi, baptizei solemnemente e puz os Santos Oleos a Maria, innocente, filha de [em branco]. Forao padrinhos Jose de Seixas Baptista e Maria Custodia de Seixas Rabello..." Vigario Joaquim Gomes Carmo.
+- Pais nao apagados: espaco deixado em branco, padrao de filha natural com pais nao declarados.
+- Data cai na janela nova 1859-1861 (Mathilde ~1875). Candidata forte pela data, identidade NAO provada: Maria sem sobrenome/pais nao se identifica so pelo nome.
+- ARK: https://www.familysearch.org/ark:/61903/3:1:9Q97-Y338-XC5?i=278&cc=1500708&groupId=1500708&lang=pt (filme DGS 004531696, imagem 278)
+- Proximo passo: cruzar padrinhos Jose de Seixas Baptista e Maria Custodia de Seixas Rabello com Nicola/Anna e com padrinhos dos irmaos.
