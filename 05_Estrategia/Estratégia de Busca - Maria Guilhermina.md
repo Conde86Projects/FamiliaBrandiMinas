@@ -362,3 +362,8 @@ Ao buscar, sempre testar estas variações:
 - Otavio Brandi n.07/05/1932 Baependi, obito 22/12/2015 Piedade de Caratinga.
 - Lindolpho certidao nascimento Baependi: n.19/08/1896, pais Paulino Jose dos Santos e Maria Guilhermina Brande, avos Nicolau Brande e Anna Silveria - prova direta filiacao dela.
 - Viva 16/03/1918: madrinha Moyses filho Jovino+Maria Paulina, Capela Bom Jesus da Vargem, padrinho Nicolau filho. Imagem https://www.familysearch.org/ark:/61903/3:1:S3HY-X3XS-L1M indice 1:1:QG6C-P9HF. Anexado perfil dela. Obito depois 1918.
+
+### Jose, Wanda, Otavio (30/12/2026, memoria Adrian)
+- Jose Sebastiao Brandi obito 09/08/2020 Piedade de Caratinga (registro), esposa Vanda/Wanda morreu de Covid cerca de um ano depois. Na visita, Wanda primeiro cismada achando levariam filha de Elton Brandi neto de Jose, depois carinhosa, chamava Andressa de prima.
+- Maria era esposa de Otavio; Otavio casou duas vezes, segunda vez e logo morreu (obito 22/12/2015). Maria da Fonseca x Maria Francisco podem ser duas esposas.
+- GitHub e memoria permanente para futuro site; FamilySearch muda e pode perder.
