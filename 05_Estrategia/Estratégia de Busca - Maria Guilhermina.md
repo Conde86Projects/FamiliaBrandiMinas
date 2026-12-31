@@ -356,3 +356,8 @@ Ao buscar, sempre testar estas variações:
 - Candidato: Francesco Antonio Brandi L1H6-6NY, n.1844 Torraca Salerno, filho Domenico Brando e Serafina Viggiano, casado Rita de Cassia Goncalves, Belmiro Braga/Juiz de Fora/Volta Grande, obito 1912. Idade/italianidade/distancia (procuracao) compativeis. SEM documento ligando a Nicola. Se irmao, pais Nicola = Domenico e Serafina. Nao fechar.
 - Batismo Anna 18/04/1875 Piracicaba, padrinho Francisco Antonio Brande: https://www.familysearch.org/ark:/61903/3:1:9Q97-Y338-XPV?view=fullText&lang=pt&groupId=M9CX-KDR
 - Sandro 29/12: Francesco seria comendador de Juiz de Fora, irmao tambem Nicola, socios em Juiz de Fora; nosso Nicola de Baependi pode ser parente, nao necessariamente irmao. Separar dois Nicolas, fonte a confirmar.
+
+### Apelido Lica e Jose Sebastiao Brandi (30/12/2026)
+- Adrian conheceu Jose Sebastiao Brandi, filho de Otavio Brandi e neto de Lindolpho, almocou na casa dele em Piedade de Caratinga. Jose contou que apelido de Maria Guilhermina era Lica e trouxe mais informacoes; morreu pouco depois da visita (obito 23/11/2019 Piedade de Caratinga). Pessoal da Lage/Vargem nao conhece nome nem apelido.
+- Otavio Brandi n.07/05/1932 Baependi, obito 22/12/2015 Piedade de Caratinga.
+- Lindolpho certidao nascimento Baependi: n.19/08/1896, pais Paulino Jose dos Santos e Maria Guilhermina Brande, avos Nicolau Brande e Anna Silveria - prova direta filiacao dela.
