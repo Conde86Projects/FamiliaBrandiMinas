@@ -361,3 +361,4 @@ Ao buscar, sempre testar estas variações:
 - Adrian conheceu Jose Sebastiao Brandi, filho de Otavio Brandi e neto de Lindolpho, almocou na casa dele em Piedade de Caratinga. Jose contou que apelido de Maria Guilhermina era Lica e trouxe mais informacoes; morreu pouco depois da visita (obito 23/11/2019 Piedade de Caratinga). Pessoal da Lage/Vargem nao conhece nome nem apelido.
 - Otavio Brandi n.07/05/1932 Baependi, obito 22/12/2015 Piedade de Caratinga.
 - Lindolpho certidao nascimento Baependi: n.19/08/1896, pais Paulino Jose dos Santos e Maria Guilhermina Brande, avos Nicolau Brande e Anna Silveria - prova direta filiacao dela.
+- Viva 16/03/1918: madrinha Moyses filho Jovino+Maria Paulina, Capela Bom Jesus da Vargem, padrinho Nicolau filho. Imagem https://www.familysearch.org/ark:/61903/3:1:S3HY-X3XS-L1M indice 1:1:QG6C-P9HF. Anexado perfil dela. Obito depois 1918.
